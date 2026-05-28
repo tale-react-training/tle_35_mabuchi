@@ -1,0 +1,31 @@
+{
+  "name": "2025_4_5",
+  "version": "1.0.0",
+  "description": "yyyymmdd でファイルを作成する その後日報を書いて github でプルリクを出す",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tale-daily/2025_4_5.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tale-daily/2025_4_5/issues"
+  },
+  "homepage": "https://github.com/tale-daily/2025_4_5#readme",
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^5.4.0",
+    "@types/react-router-dom": "^5.3.3",
+    "react-hook-form": "^7.76.1",
+    "react-router-dom": "^6.30.3",
+    "yup": "^1.7.1"
+  }
+}
